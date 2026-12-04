@@ -10,6 +10,7 @@ body:
       options:
         - Hunter Pet Guide (WoW Forever)
         - Rogue's Toolkit (WoW Forever)
+        - Dungeon Sonar (WoW Forever)
     validations:
       required: true
   - type: textarea

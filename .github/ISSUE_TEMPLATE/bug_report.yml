@@ -14,6 +14,7 @@ body:
       options:
         - Hunter Pet Guide (WoW Forever)
         - Rogue's Toolkit (WoW Forever)
+        - Dungeon Sonar (WoW Forever)
     validations:
       required: true
   - type: input
@@ -47,7 +48,7 @@ body:
     id: step
     attributes:
       label: Which step or box?
-      description: "Hunter Pet Guide: the step name. Rogue's Toolkit: the lockbox name."
+      description: "Hunter Pet Guide: the step name. Rogue's Toolkit: the lockbox name. Dungeon Sonar: the dungeon (and boss)."
       placeholder: "Skill upgrades (pet lvl 8) / Steel Lockbox"
   - type: textarea
     id: what
