@@ -4,6 +4,7 @@ This is where you can report problems with my WoW Forever addons, or suggest new
 
 - **Hunter Pet Guide** - hunter pet guide: https://www.curseforge.com/wow/addons/hunter-pet-guide
 - **Rogue's Toolkit** - rogue helpers (lockboxes and more)
+- **Dungeon Sonar** - dungeon and raid maps with your position, bosses and loot: https://www.curseforge.com/wow/addons/dungeon-sonar-navigation-wow-forever
 
 ## Report a bug or share an idea
 
