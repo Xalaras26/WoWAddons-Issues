@@ -5,6 +5,7 @@ This is where you can report problems with my WoW Forever addons, or suggest new
 - **Hunter Pet Guide** - hunter pet guide: https://www.curseforge.com/wow/addons/hunter-pet-guide
 - **Rogue's Toolkit** - rogue tools in one window (lockboxes, poison check, macros, map pins and more): https://www.curseforge.com/wow/addons/rogues-toolkit-by-xalaras
 - **Dungeon Sonar** - dungeon and raid maps with your position, bosses and loot: https://www.curseforge.com/wow/addons/dungeon-sonar-navigation-wow-forever
+- **Inspect Try On** - see an inspected player's outfit on your own character
 
 ## Report a bug or share an idea
 

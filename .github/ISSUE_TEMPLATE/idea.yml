@@ -11,6 +11,7 @@ body:
         - Hunter Pet Guide (WoW Forever)
         - Rogue's Toolkit (WoW Forever)
         - Dungeon Sonar (WoW Forever)
+        - Inspect Try On (WoW Forever)
     validations:
       required: true
   - type: textarea
